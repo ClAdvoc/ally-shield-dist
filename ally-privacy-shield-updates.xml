@@ -3,7 +3,7 @@
      static HTTPS host (UPDATES_HOST); point the Chrome Enterprise policy's update_url here. Bump the
      version here and in extension/manifest.json on each release, and re-pack. -->
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
-  <app appid='idhbaemgbapcapebnmemoaabcnhbooif'>
-    <updatecheck codebase='https://raw.githubusercontent.com/ClAdvoc/ally-shield-dist/main/ally-privacy-shield-0.4.1.crx' version='0.4.1' />
+  <app appid='mnplnhaolbblgdghnoebeiackggmihlo'>
+    <updatecheck codebase='https://raw.githubusercontent.com/ClAdvoc/ally-shield-dist/main/ally-privacy-shield-0.4.3.crx' version='0.4.3' />
   </app>
 </gupdate>
